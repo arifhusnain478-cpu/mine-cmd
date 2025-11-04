@@ -1,0 +1,50 @@
+.card{
+    width: 140px;
+    /* border: 2px solid black; */
+    display: inline-block;
+    border-radius: 5px;
+    padding: 3px;
+    margin: 3px;
+    /* box-shadow: rgba(0, 0, 0, 0.35) 0px -50px 36px -28px inset; */
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+
+    
+
+}
+ .card:hover{
+    cursor: pointer;
+    
+ }
+ .under-line:hover{
+    text-decoration: underline;
+ }
+ .bold{
+   padding-left: 3px;
+    font-weight: bold;
+ }
+
+ 
+
+.imgcon{
+    /* display: inline-block; */
+    width: 100%;
+    border-radius: 6px;
+    margin: 0;
+
+    
+}
+.button{
+     border-radius:5px ;
+     color:#F3F4F6 ;
+     background-color:#405CF5;
+     cursor: pointer;
+
+    width: 100%;
+}
+.under-line{
+   line-height: 22px;
+   padding:3px ;
+}
+/* ................. */
+
+
